@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-live-environment: live environment component model.
 //!
 //! Real implementation: environments, events, validation, deterministic storage.
