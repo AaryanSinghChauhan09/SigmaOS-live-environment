@@ -1,6 +1,6 @@
 ---
 name: sigmaos-live-environment-maintenance
-description: Maintain SigmaOS-live-environment (system): Live Environment
+description: "Maintain SigmaOS-live-environment (system): Live Environment"
 ---
 
 # SigmaOS-live-environment Maintenance & Parity Skill
