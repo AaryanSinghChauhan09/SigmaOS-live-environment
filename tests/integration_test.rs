@@ -1,10 +1,17 @@
-// Integration test for SigmaOS-live-environment
-// Verifies the crate builds and links as a dependency.
-#![allow(unused_imports)]
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 
-use live_environment as _;
+use live_environment::parse_cmdline;
 
 #[test]
-fn crate_links_and_runs() {
-    assert_eq!(2 + 2, 4);
+fn parse_cmdline_handles_flags_and_key_values() {
+    // Arrange
+    let cmdline = "BOOT_IMAGE=/live/vmlinuz boot=live quiet splash persistence";
+
+    // Act
+    let map = parse_cmdline(cmdline);
+
+    // Assert
+    assert_eq!(map.get("boot").map(String::as_str), Some("live"));
+    assert_eq!(map.get("persistence").map(String::as_str), Some("1"));
 }
