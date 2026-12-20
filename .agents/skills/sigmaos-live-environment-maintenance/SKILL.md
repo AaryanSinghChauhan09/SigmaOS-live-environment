@@ -45,13 +45,10 @@ Use this skill whenever modifying `SigmaOS-live-environment` code, tests, manife
 ### 3.2 Component-Specific Rules
 
 ### Component-Specific Rules
-- Define the live-session contract: autologin user, session type, hardware
-  enablement (non-free firmware), no persistence on live media.
-- Boot must work on BIOS and UEFI; degrade gracefully on missing hardware
-  (missing GPU/audio must not block reaching the session).
-- Ship services as systemd units consumable by `SigmaOS-ISO`'s
-  `includes.chroot` without drift; verify with the QEMU boot smoke job.
-- Keep the session minimal and reproducible — no host-mutable state.
+- Keep `COMPONENT.toml` truthful (`description`, `provides`, `depends_on`) and run `make verify` in `sigmaos-work/SigmaOS/` when `[contract]` fields change.
+- Load the domain skill matching this component's area (see §7) and treat the gates in `STATUS.md` §4.1/§4.1a as the definition of done.
+- On the Debian edition, prefer apt/dpkg semantics, `--dry-run`-first destructive ops, UEFI+BIOS coverage, and preseed parity; on the Arch track, pacman/libalpm equivalents.
+
 
 ### 3.3 Build & Test Commands
 
