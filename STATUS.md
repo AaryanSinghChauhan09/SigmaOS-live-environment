@@ -57,6 +57,22 @@ Architectural and reliability patterns inspired by mature open-source components
 - [ ] Replace `$comp` template placeholders in `wiki/` and sync to the SigmaOS GitHub Wiki.
 - [ ] Deliver declared next milestone: Hardware and runtime integration.
 
+### 4.1a Debian-Edition Readiness (Debian/Mint-inspired gates)
+
+The live session on the Debian edition is the live-build `iso/live` config
+plus `sigmaos-debian-extras.service` first-boot overlay. This component's
+role:
+
+- [ ] Define/verify the live-session contract: autologin user, session
+      type, hardware enablement (non-free firmware), persistence story
+      (none for live media; overlay for installed system).
+- [ ] Ensure the live environment boots both BIOS and UEFI paths and
+      degrades gracefully on missing hardware (Mint/Debian live-session
+      parity).
+- [ ] Map live-session services to systemd units so `SigmaOS-ISO`'s
+      `includes.chroot` can consume them without drift.
+- [ ] QEMU smoke test: boot ISO, reach live session, run `sigmaos-doctor`.
+
 ### 4.2 Architecture & Feature Roadmap (Package Management, Build Systems & ISO/Installer)
 
 1. Implement atomic, lockfile-guarded transactions with pre/post-transaction hooks and rollback snapshots (pacman/Nix pattern).
