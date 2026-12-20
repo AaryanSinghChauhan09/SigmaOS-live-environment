@@ -45,8 +45,13 @@ Use this skill whenever modifying `SigmaOS-live-environment` code, tests, manife
 ### 3.2 Component-Specific Rules
 
 ### Component-Specific Rules
-<Add domain-specific rules for this component's area of operation.>
-
+- Define the live-session contract: autologin user, session type, hardware
+  enablement (non-free firmware), no persistence on live media.
+- Boot must work on BIOS and UEFI; degrade gracefully on missing hardware
+  (missing GPU/audio must not block reaching the session).
+- Ship services as systemd units consumable by `SigmaOS-ISO`'s
+  `includes.chroot` without drift; verify with the QEMU boot smoke job.
+- Keep the session minimal and reproducible — no host-mutable state.
 
 ### 3.3 Build & Test Commands
 
