@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-live-environment
 - **Description:** Live Environment
-- **Implementation:** Rust crate — 2 source file(s), ~283 LOC
+- **Implementation:** Rust — 3 source file(s), ~300 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs(wiki): remove stray .bak migration artifacts (2026-12-20)
+- **Last commit:** docs(skill): fill maintenance status from STATUS.md + README touch-ups (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
