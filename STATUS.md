@@ -59,7 +59,7 @@ Architectural and reliability patterns inspired by mature open-source components
 
 ### 4.1a Debian-Edition Readiness (Debian/Mint-inspired gates)
 
-The live session on the Debian edition is the live-build `iso/live` config
+The live session on the Debian edition is the `SigmaOS-ISO/iso/debian-live` live-build config
 plus `sigmaos-debian-extras.service` first-boot overlay. This component's
 role:
 
