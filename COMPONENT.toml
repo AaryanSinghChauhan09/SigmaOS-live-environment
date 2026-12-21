@@ -7,7 +7,7 @@ description = "Live Environment"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-live-environment"]
 depends_on = []
 
 [maturity]
