@@ -51,5 +51,5 @@ cargo fmt --check
 ## See Also
 
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — live images this component detects/dispatches for
-- [SigmaOS-live-iso](https://github.com/AaryanSinghChauhan09/SigmaOS-live-iso) — ISO generation (archived scaffold; real pipeline in SigmaOS-ISO)
+- [SigmaOS-live-iso](https://github.com/AaryanSinghChauhan09/SigmaOS-live-iso) — ISO generation (archived scaffold; real pipeline in SigmaOS-ISO) — Bootable ISO image builder and QEMU smoke test runner
 - [SigmaOS-live-usb-builder](https://github.com/AaryanSinghChauhan09/SigmaOS-live-usb-builder) — live USB flashing
