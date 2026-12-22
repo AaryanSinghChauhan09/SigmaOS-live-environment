@@ -4,7 +4,7 @@ Live Environment
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-live-environment`
 - **Maturity:** Implemented
 - **Language:** rust
 
