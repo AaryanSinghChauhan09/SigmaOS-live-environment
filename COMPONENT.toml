@@ -3,7 +3,7 @@ name = "SigmaOS-live-environment"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Live Environment"
+description = "Live environment — archiso/live-boot environment detection"
 upstream = []
 
 [contract]

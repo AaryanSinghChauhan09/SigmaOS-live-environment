@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Live Environment
+- **Description:** Live environment — archiso/live-boot environment detection
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-live-environment` · Version `0.1.0` · Kind `installer` · Category `Installer`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

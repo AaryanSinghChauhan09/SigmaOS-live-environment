@@ -1,6 +1,6 @@
 # SigmaOS-live-environment Component Wiki
 
-Live Environment
+Live environment — archiso/live-boot environment detection
 
 ## Component contract
 

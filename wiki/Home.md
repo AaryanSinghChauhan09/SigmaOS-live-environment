@@ -1,10 +1,10 @@
 # SigmaOS-live-environment
 
-Live Environment
+Live environment — archiso/live-boot environment detection
 
 ## Overview
 
-`SigmaOS-live-environment` — Live Environment. It follows the fleet-wide
+`SigmaOS-live-environment` — Live environment — archiso/live-boot environment detection. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
