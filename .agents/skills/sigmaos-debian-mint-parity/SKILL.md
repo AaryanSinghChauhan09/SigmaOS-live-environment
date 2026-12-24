@@ -10,7 +10,7 @@ Apply this skill when aligning `SigmaOS-live-environment` (`Live Image, Installe
 ## 1. Domain Parity Benchmarks (Internal Reference Only)
 
 - **Debian Benchmark:** Debian `live-build`, `mmdebstrap`, `debian-installer` `preseed.cfg`, and `trixie` suite pinning
-- **Linux Mint Benchmark:** Linux Mint `live-installer`/`mintstick`, Pop!_OS `popsicle`/recovery refresh, and Bodhi minimal low-RAM live profile
+- **Linux Mint Benchmark:** Mint `live-installer`/`mintstick`, Pop!_OS `popsicle`/recovery refresh, Bodhi minimal low-RAM, and Kali read-only forensic boot
 - **Contract:** `provides`: `sigmaos-live-environment` · `depends_on`: none
 
 ## 2. Packaging, FHS & Identity Rules
