@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Live environment — archiso/live-boot environment detection
- Live environment — archiso/live-boot environment detection
+ SigmaOS component: Live environment — archiso/live-boot environment detection
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
