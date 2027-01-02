@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-live-environment"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-live-environment" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_live_environment" \
         "${STAGE}/usr/bin/sigmaos-live-environment"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-live-environment/copyright"
