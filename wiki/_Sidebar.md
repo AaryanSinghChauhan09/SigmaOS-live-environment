@@ -1,6 +1,7 @@
 ## SigmaOS-live-environment
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-live-environment — Development Plan
 - [live-environment_Wiki](live-environment_Wiki.md) — SigmaOS-live-environment Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-live-environment — Regression Matrix
 - [SIGMAOS-LIVE-ENVIRONMENT_Wiki](SIGMAOS-LIVE-ENVIRONMENT_Wiki.md) — SigmaOS-SigmaOS-live-environment Component Wiki
